@@ -1,0 +1,184 @@
+{
+  "_about": "Reference key/ciphertext/signature sizes (in BYTES) for NIST-standardised post-quantum algorithms and their classical baselines. Sizes are drawn from FIPS 203/204/205, the Falcon (FN-DSA) draft, and standard classical parameters. NIST security categories: 1 ~= AES-128 / 2 ~= SHA-256 collision / 3 ~= AES-192 / 5 ~= AES-256.",
+  "_units": "bytes",
+  "kems": [
+    {
+      "name": "ML-KEM-512",
+      "standard": "FIPS 203 (Kyber)",
+      "family": "lattice (Module-LWE)",
+      "nist_level": 1,
+      "public_key": 800,
+      "secret_key": 1632,
+      "ciphertext": 768,
+      "shared_secret": 32,
+      "quantum_safe": true
+    },
+    {
+      "name": "ML-KEM-768",
+      "standard": "FIPS 203 (Kyber)",
+      "family": "lattice (Module-LWE)",
+      "nist_level": 3,
+      "public_key": 1184,
+      "secret_key": 2400,
+      "ciphertext": 1088,
+      "shared_secret": 32,
+      "quantum_safe": true
+    },
+    {
+      "name": "ML-KEM-1024",
+      "standard": "FIPS 203 (Kyber)",
+      "family": "lattice (Module-LWE)",
+      "nist_level": 5,
+      "public_key": 1568,
+      "secret_key": 3168,
+      "ciphertext": 1568,
+      "shared_secret": 32,
+      "quantum_safe": true
+    },
+    {
+      "name": "X25519 (ECDH)",
+      "standard": "RFC 7748 (classical)",
+      "family": "elliptic curve (Curve25519)",
+      "nist_level": 1,
+      "public_key": 32,
+      "secret_key": 32,
+      "ciphertext": 32,
+      "shared_secret": 32,
+      "quantum_safe": false
+    },
+    {
+      "name": "ECDH P-256",
+      "standard": "SP 800-56A (classical)",
+      "family": "elliptic curve (NIST P-256)",
+      "nist_level": 1,
+      "public_key": 65,
+      "secret_key": 32,
+      "ciphertext": 65,
+      "shared_secret": 32,
+      "quantum_safe": false
+    },
+    {
+      "name": "RSA-2048 (KEM/KT)",
+      "standard": "classical",
+      "family": "integer factorisation",
+      "nist_level": 1,
+      "public_key": 256,
+      "secret_key": 1190,
+      "ciphertext": 256,
+      "shared_secret": 32,
+      "quantum_safe": false
+    }
+  ],
+  "signatures": [
+    {
+      "name": "ML-DSA-44",
+      "standard": "FIPS 204 (Dilithium2)",
+      "family": "lattice (Module-LWE/SIS)",
+      "nist_level": 2,
+      "public_key": 1312,
+      "secret_key": 2560,
+      "signature": 2420,
+      "quantum_safe": true
+    },
+    {
+      "name": "ML-DSA-65",
+      "standard": "FIPS 204 (Dilithium3)",
+      "family": "lattice (Module-LWE/SIS)",
+      "nist_level": 3,
+      "public_key": 1952,
+      "secret_key": 4032,
+      "signature": 3309,
+      "quantum_safe": true
+    },
+    {
+      "name": "ML-DSA-87",
+      "standard": "FIPS 204 (Dilithium5)",
+      "family": "lattice (Module-LWE/SIS)",
+      "nist_level": 5,
+      "public_key": 2592,
+      "secret_key": 4896,
+      "signature": 4627,
+      "quantum_safe": true
+    },
+    {
+      "name": "Falcon-512",
+      "standard": "FN-DSA draft (FIPS 206)",
+      "family": "lattice (NTRU)",
+      "nist_level": 1,
+      "public_key": 897,
+      "secret_key": 1281,
+      "signature": 666,
+      "quantum_safe": true
+    },
+    {
+      "name": "Falcon-1024",
+      "standard": "FN-DSA draft (FIPS 206)",
+      "family": "lattice (NTRU)",
+      "nist_level": 5,
+      "public_key": 1793,
+      "secret_key": 2305,
+      "signature": 1280,
+      "quantum_safe": true
+    },
+    {
+      "name": "SLH-DSA-128s",
+      "standard": "FIPS 205 (SPHINCS+ SHA2-128s)",
+      "family": "hash-based (stateless)",
+      "nist_level": 1,
+      "public_key": 32,
+      "secret_key": 64,
+      "signature": 7856,
+      "quantum_safe": true
+    },
+    {
+      "name": "SLH-DSA-128f",
+      "standard": "FIPS 205 (SPHINCS+ SHA2-128f)",
+      "family": "hash-based (stateless)",
+      "nist_level": 1,
+      "public_key": 32,
+      "secret_key": 64,
+      "signature": 17088,
+      "quantum_safe": true
+    },
+    {
+      "name": "SLH-DSA-256s",
+      "standard": "FIPS 205 (SPHINCS+ SHA2-256s)",
+      "family": "hash-based (stateless)",
+      "nist_level": 5,
+      "public_key": 64,
+      "secret_key": 128,
+      "signature": 29792,
+      "quantum_safe": true
+    },
+    {
+      "name": "RSA-2048",
+      "standard": "classical",
+      "family": "integer factorisation",
+      "nist_level": 1,
+      "public_key": 256,
+      "secret_key": 1190,
+      "signature": 256,
+      "quantum_safe": false
+    },
+    {
+      "name": "RSA-3072",
+      "standard": "classical",
+      "family": "integer factorisation",
+      "nist_level": 1,
+      "public_key": 384,
+      "secret_key": 1770,
+      "signature": 384,
+      "quantum_safe": false
+    },
+    {
+      "name": "ECDSA P-256",
+      "standard": "FIPS 186-5 (classical)",
+      "family": "elliptic curve (NIST P-256)",
+      "nist_level": 1,
+      "public_key": 64,
+      "secret_key": 32,
+      "signature": 64,
+      "quantum_safe": false
+    }
+  ]
+}

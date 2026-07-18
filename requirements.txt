@@ -1,0 +1,7 @@
+# The toolkit runs on the Python standard library alone (json, hashlib, hmac,
+# secrets, argparse). The following are OPTIONAL: if present, the hybrid demo
+# uses real post-quantum / classical primitives instead of the bundled dataset
+# and toy placeholder. Uncomment to install.
+
+# cryptography>=41    # enables real X25519 for the classical KEM half
+# liboqs-python       # (package name: oqs) enables real ML-KEM/Kyber
